@@ -1,0 +1,346 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    transform: translateY(-6%);
+}
+
+.container{
+    display: grid;
+    height: 100%;
+    grid-template-columns: 4fr 2fr 2fr 1.8fr;
+    grid-template-rows: 1fr 2fr 1.1fr;
+    gap: 30px;
+    padding: 50px;
+
+    grid-template-areas: 
+    "self port port port"
+    "self image image project"
+    "self client last last";
+}
+
+.arrow{
+    z-index: 40;
+}
+
+.arrow i{
+    font-size: 25px;
+}
+
+.arrow i:nth-child(1) {
+    transform: rotate(45deg);
+    font-size: 80px;
+    position: absolute;
+    right: 80px;
+    top: 50px;
+    z-index: 20;
+}
+
+.arrow i:nth-child(2) {
+    transform: rotate(45deg);
+    font-size: 40px;
+    font-weight: 100;
+    position: absolute;
+    right: 50px;
+    top: 220px;
+    z-index: 20;
+}
+
+.arrow i:nth-child(3) {
+    transform: rotate(45deg);
+    font-size: 40px;
+    font-weight: 100;
+    position: absolute;
+    right: 50px;
+    top: 340px;
+    z-index: 20;
+}
+
+.arrow i:nth-child(4) {
+    transform: rotate(45deg);
+    font-size: 40px;
+    font-weight: 100;
+    position: absolute;
+    right: 50px;
+    top: 500px;
+    z-index: 200;
+}
+
+.arrow i:nth-child(5) {
+    transform: rotate(45deg);
+    font-size: 40px;
+    font-weight: 100;
+    position: absolute;
+    right: 500px;
+    top: 500px;
+    z-index: 200;
+}
+
+.arrow i:nth-child(6) {
+    transform: rotate(45deg);
+    font-size: 40px;
+    font-weight: 100;
+    position: absolute;
+    right: 270px;
+    top: 220px;
+    z-index: 20;
+}
+
+
+.logo{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    z-index: 10;
+    top: 430px;
+    left: 230px;
+}
+
+.logo img{
+    width: 250px;
+}
+
+.self{
+    background-color: rgb(134, 130, 238);
+    padding-left: 30px;
+    position: relative;
+    grid-area: self;
+    
+
+}
+
+.self .big{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding-top: 300px;
+    gap: 30px;
+}
+
+.self .big h1{
+    font-size: 60px;
+}
+
+.big h1 span {
+    font-weight: 100;
+}
+
+.big p{
+    font-size: 14px;
+}
+
+.meow {
+    position: absolute;
+    z-index: 20;
+    width: 550px;
+    top: 90px;
+    left: 12px;
+}
+
+.meow img{
+    border-radius: 50%;
+}
+
+.about{
+    color: black;
+    background-color: white;
+    padding: 60px;
+    position: absolute;
+    font-size: 18px;
+    display: flex;
+    word-spacing: 4px;
+    top: 40px;
+    left: 10px;
+    z-index: 2;
+    clip-path: polygon(100% 0, 74% 45%, 0 45%, 0 0);
+}
+
+
+
+.about p{
+    transform: translateY(-160%);
+}
+
+
+
+.focus{
+    font-size: 270px;
+    position: absolute;
+    z-index: 10;
+    top: 90px;
+    left: 180px;
+}
+.focus i{
+    color: rgb(226, 154, 231);
+}
+
+nav{
+    display: flex;
+    position: absolute;
+    transform: rotate(-90deg);
+    top: 410px;
+    gap: 50px;
+    left: -165px;
+}
+
+.port{
+    grid-area: port;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+}
+
+.image{
+    grid-area: image;
+    position: relative;
+}
+
+.image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.image i{
+    font-size: 30px;
+    border-radius: 50%;
+    padding: 10px;
+    background-color: rgb(210, 209, 209);
+    opacity: 0.6;
+    position: absolute;
+    right: 210px;
+    top: 105px;
+}
+
+.project{
+    height: 100%;
+    width: 100%;
+    grid-area: project;
+    background-color: rgb(99, 246, 190);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 20px;
+}
+
+.project .up{
+    padding-top: 20px;
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.project .up h2{
+    font-size: 35px;
+}
+
+.project .up p{
+    font-weight: 100;
+}
+
+.project .down{
+    padding-bottom: 10px;
+    height: 60%;
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(197, 123, 237);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.project .down h2{
+    font-size: 35px;
+}
+
+.project .down p{
+    font-weight: 100;
+}
+
+.client{
+    grid-area: client;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+    background-color: rgb(85, 85, 85);
+    border-radius: 20px;
+}
+
+.client i{
+    font-size: 40px;
+}
+
+.client p{
+    font-size: 20px;
+}
+
+
+.last{
+    height: 100%;
+    width: 100%;
+    grid-area: last;
+    background-color: blanchedalmond;
+    position: relative;
+    border-radius: 20px;
+}
+
+.last img{
+    height: 100%;
+    width: 100%;
+    border-radius: 21px;
+}
+
+.last .meow{
+    top: 0px;
+    left: 206px;
+    height: 100%;
+    width: 50%;
+    background-color: rgb(255, 201, 66);
+    position: absolute;
+}
+
+.meow{
+    display: flex;
+    flex-direction: column;
+    padding-left: 55px;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 20px;
+}
+
+.meow h2{
+    font-size: 35px;
+}
+
+.meow p{
+    font-size: 15px;
+}
+
+.meow p span{
+    font-size: 20px;
+}

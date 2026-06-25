@@ -1,0 +1,437 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    color: white;
+    padding: 5px;
+}
+
+.container{
+    height: 100%;
+    padding: 10px;
+    border: 2px solid rgb(35, 35, 35);
+    background: #121212;
+    border-radius: 30px;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: 1fr 1fr 1fr 1fr 2fr;
+
+    grid-template-areas: 
+    "first first second third four"
+    "first first second third eight"
+    "five six seven seven eight"
+    "five six seven seven nine"
+    "ten ten ten eleven eleven";
+}
+
+.first {
+    grid-area: first;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 3px solid black;
+    border-radius: 25px;
+    padding: 20px 25px;
+    background-color: rgb(24, 24, 24);;
+}
+
+.first .up{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.first .up img{
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.first .up .info{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.first .up h4 {
+    font-size: 12px;
+}
+
+.first .up p {
+    font-size: 9px;
+    opacity: 0.6;
+}
+
+.first .down{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.first .down h2{
+    font-size: 20px;
+}
+
+.first .down p{
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+.second {
+    grid-area: second;
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 2px;
+    background-color: black;
+}
+
+.second img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.third {
+    grid-area: third;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 25px;
+    padding: 3px;
+}
+
+.third img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.four {
+    grid-area: four;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.four .up{
+    display: flex;
+    gap: 25px;
+}
+
+.four .up i{
+    font-size: 20px;
+    padding: 8px;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color: rgb(24,24,24);
+
+}
+
+.four .down{
+    display: flex;
+    gap: 25px;
+}
+
+.four .down i{
+    font-size: 20px;
+    padding: 8px;
+    border: 3px solid black;
+    border-radius: 10px;
+    background-color: rgb(24,24,24);
+}
+
+.five {
+    grid-area: five;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 25px;
+    padding: 3px;
+}
+
+.five img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.six {
+    grid-area: six;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    border: 3px solid black;
+    border-radius: 25px;
+    padding: 20px 25px;
+    background-color: rgb(24,24,24);
+}
+
+.six .up{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.six .up p{
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+.six .up h4{
+    font-size: 13px;
+}
+
+.six .down{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.six .down i{
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 10px;
+    background-color: rgb(33, 32, 32);
+}
+
+.six .down .one{
+    display: flex;
+    gap: 10px;
+}
+
+.six .down .two{
+    display: flex;
+    gap: 10px;
+    transform: translateX(-7%);
+}
+
+.seven {
+    grid-area: seven;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 25px;
+    padding: 3px;
+}
+
+.seven img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.eight {
+    grid-area: eight;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border: 3px solid black;
+    border-radius: 25px;
+    background-color: rgb(24,24,24);
+}
+
+.eight .up{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.eight .up h4{
+    font-size: 13px;
+}
+
+.eight .up p{
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+.eight .down{
+    padding-left: 150px;
+}
+
+.eight .down i{
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 50%;
+    background-color: rgb(28, 26, 26);
+    border: 2px solid rgb(71, 71, 71);
+}
+
+.nine{
+    grid-area: nine;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(24,24,24);
+    border: 3px solid black;
+    border-radius: 25px;
+}
+.switch{
+    position: relative;
+    width: 70px;
+    height: 36px;
+}
+
+.switch input{
+    display: none;
+}
+
+.slider{
+    position: absolute;
+    inset: 0;
+
+    background: #1f1f1f;
+    border-radius: 50px;
+
+    cursor: pointer;
+    transition: .4s;
+}
+
+.slider i{
+    position: absolute;
+
+    height: 28px;
+    width: 28px;
+
+    right: 4px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    background: white;
+    color: black;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 15px;
+
+    transition: .4s;
+}
+
+input:checked + .slider{
+    background: #3a3a3a;
+}
+
+input:checked + .slider i{
+    left: 4px;
+    right: auto;
+
+    background: #fff;
+}
+
+input:checked + .slider i::before{
+    content: "\f1bf"; 
+}
+
+
+
+.ten {
+    grid-area: ten;
+    display: flex;
+    border: 3px solid black;
+    border-radius: 25px;
+    background-color: rgb(24,24,24);
+}
+
+.ten .one{
+    padding-left: 30px;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ten .one h3{
+    font-size: 18px;
+}
+
+.ten .one p{
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+.ten .two{
+    height: 120px;
+    width: 120px;
+    transform: translate(150%,20%);
+}
+
+.ten .two img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+
+    
+
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 50%,
+        black 80%,
+        transparent
+    );
+}
+
+.eleven {
+    grid-area: eleven;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    border: 3px solid black;
+    border-radius: 25px;
+    background-color: rgb(24,24,24);
+}
+
+.eleven .up {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 20px;
+}
+
+.eleven .up p{
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+.eleven .up p i{
+    color: yellow;
+}
+
+.eleven .up h3{
+    font-size: 20px;
+}
+
+.eleven .down{
+    padding-left: 375px;
+}
+
+.eleven .down i{
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 50%;
+    background-color: rgb(28, 26, 26);
+    border: 2px solid rgb(71, 71, 71);
+}
+
